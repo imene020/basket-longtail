@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "basket-longtail"
+version = "0.1.0"
+description = "What a grocery recommender is actually worth, on real Instacart baskets"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pyarrow>=14", "matplotlib>=3.7", "huggingface-hub>=0.20"]
+
+[tool.setuptools.packages.find]
+include = ["basket*"]
